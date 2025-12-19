@@ -1,3 +1,4 @@
 from django.contrib import admin
+from .models import Book, Article, Author, Post
 
-# Register your models here.
+admin.site.register([Book, Article, Author, Post])
